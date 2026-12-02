@@ -1,5 +1,4 @@
 http://www.breaknews.com/1253938	2026-11-26T04:00:46+09:00
-http://www.ccnnews.co.kr/news/articleView.html?idxno=417065	2026-11-02T11:08:46+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417467	2026-11-10T04:36:47+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417541	2026-11-11T01:51:38+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417567	2026-11-11T01:51:42+09:00
@@ -8,9 +7,11 @@ http://www.ccnnews.co.kr/news/articleView.html?idxno=418012	2026-11-19T02:52:04+
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418150	2026-11-21T02:38:02+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418426	2026-11-26T04:00:47+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418609	2026-11-30T02:28:57+09:00
+http://www.ccnnews.co.kr/news/articleView.html?idxno=418783	2026-12-02T15:38:52+09:00
 http://www.cctimes.kr/news/articleView.html?idxno=936564	2026-11-11T01:51:40+09:00
 http://www.cctimes.kr/news/articleView.html?idxno=939091	2026-11-26T04:00:45+09:00
 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=920063	2026-11-11T11:34:02+09:00
+http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924493	2026-12-02T15:38:55+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=817055	2026-11-11T01:51:40+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=817109	2026-11-12T01:57:26+09:00
 http://www.newsprime.co.kr/news/article.html?no=755855	2026-11-21T02:37:59+09:00
@@ -29,6 +30,7 @@ https://www.bzeronews.com/news/articleView.html?idxno=825139	2026-11-11T01:51:41
 https://www.ccdailynews.com/news/articleView.html?idxno=2450919	2026-11-12T12:38:51+09:00
 https://www.ccdailynews.com/news/articleView.html?idxno=2452526	2026-11-21T02:38:00+09:00
 https://www.ccdailynews.com/news/articleView.html?idxno=2453617	2026-11-27T03:52:32+09:00
+https://www.ccdailynews.com/news/articleView.html?idxno=2454495	2026-12-02T15:38:53+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=362489	2026-11-12T12:38:53+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363309	2026-11-21T02:38:01+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363852	2026-11-28T03:44:37+09:00
@@ -46,9 +48,9 @@ https://www.gukjenews.com/news/articleView.html?idxno=3756726	2026-11-19T12:59:3
 https://www.gukjenews.com/news/articleView.html?idxno=3758926	2026-11-21T12:48:59+09:00
 https://www.gukjenews.com/news/articleView.html?idxno=3762775	2026-11-26T04:00:44+09:00
 https://www.gukjenews.com/news/articleView.html?idxno=3764882	2026-11-27T13:49:26+09:00
+https://www.gukjenews.com/news/articleView.html?idxno=3769880	2026-12-02T15:38:54+09:00
 https://www.inews365.com/news/article.html?no=943126	2026-11-12T01:57:24+09:00
 https://www.inews365.com/news/article.html?no=945221	2026-11-25T14:15:22+09:00
-https://www.jbnews.com/news/articleView.html?idxno=1514858	2026-11-02T00:52:36+09:00
 https://www.jbnews.com/news/articleView.html?idxno=1515664	2026-11-12T01:57:22+09:00
 https://www.joongdo.co.kr/web/view.php?key=20261110010003559	2026-11-11T01:51:39+09:00
 https://www.joongdo.co.kr/web/view.php?key=20261111010003983	2026-11-12T01:57:25+09:00
@@ -65,3 +67,4 @@ https://www.sentv.co.kr/article/view/sentv202611270057	2026-11-27T13:49:27+09:00
 https://www.sisajournal.com/news/articleView.html?idxno=393835	2026-11-13T12:13:20+09:00
 https://www.tournews21.com/news/articleView.html?idxno=148206	2026-11-12T12:38:51+09:00
 https://www.viva100.com/article/20261122500685	2026-11-23T12:33:40+09:00
+https://www.viva100.com/article/20261202500738	2026-12-02T15:38:54+09:00
