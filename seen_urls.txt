@@ -1,5 +1,4 @@
 http://www.breaknews.com/1253938	2026-11-26T04:00:46+09:00
-http://www.ccnnews.co.kr/news/articleView.html?idxno=417467	2026-11-10T04:36:47+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417541	2026-11-11T01:51:38+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417567	2026-11-11T01:51:42+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=417593	2026-11-12T01:57:23+09:00
@@ -25,7 +24,6 @@ https://n.news.naver.com/mnews/article/008/0005439161?sid=101	2026-11-11T01:51:3
 https://n.news.naver.com/mnews/article/421/0009323361?sid=102	2026-12-03T03:01:29+09:00
 https://n.news.naver.com/mnews/article/584/0000040096?sid=105	2026-11-11T11:34:03+09:00
 https://n.news.naver.com/mnews/article/586/0000142190?sid=102	2026-11-13T12:13:20+09:00
-https://www.aflnews.co.kr/news/articleView.html?idxno=331292	2026-11-10T04:36:46+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=331497	2026-11-12T12:38:52+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=332131	2026-11-21T02:38:02+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=332756	2026-12-01T07:07:22+09:00
@@ -42,7 +40,6 @@ https://www.dynews.co.kr/news/articleView.html?idxno=873768	2026-11-13T02:25:51+
 https://www.ekn.kr/web/view.php?key=20261112027258408	2026-11-12T12:38:52+09:00
 https://www.ekn.kr/web/view.php?key=20261125021494492	2026-11-26T04:00:46+09:00
 https://www.goodkyung.com/news/articleView.html?idxno=293476	2026-11-16T11:35:53+09:00
-https://www.goodmorningcc.com/news/articleView.html?idxno=455441	2026-11-10T04:36:46+09:00
 https://www.goodmorningcc.com/news/articleView.html?idxno=455647	2026-11-12T01:57:27+09:00
 https://www.greened.kr/news/articleView.html?idxno=354318	2026-11-11T01:51:41+09:00
 https://www.gukjenews.com/news/articleView.html?idxno=3748558	2026-11-12T01:57:26+09:00
