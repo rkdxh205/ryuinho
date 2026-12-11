@@ -7,7 +7,6 @@ http://www.ccnnews.co.kr/news/articleView.html?idxno=418609	2026-11-30T02:28:57+
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418783	2026-12-02T15:38:52+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418874	2026-12-03T20:03:54+09:00
 http://www.cctimes.kr/news/articleView.html?idxno=939091	2026-11-26T04:00:45+09:00
-http://www.chungnamilbo.co.kr/news/articleView.html?idxno=920063	2026-11-11T11:34:02+09:00
 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924493	2026-12-02T15:38:55+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=817109	2026-11-12T01:57:26+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=817958	2026-12-03T03:01:28+09:00
@@ -16,8 +15,8 @@ http://www.newsprime.co.kr/news/article.html?no=756445	2026-11-25T14:15:22+09:00
 https://cc.newdaily.co.kr/site/data/html/2026/11/13/2026111300010.html	2026-11-13T12:13:20+09:00
 https://daily.hankooki.com/news/articleView.html?idxno=1424195	2026-11-12T01:57:27+09:00
 https://daily.hankooki.com/news/articleView.html?idxno=1429554	2026-11-27T03:52:32+09:00
+https://n.news.naver.com/mnews/article/047/0002539205?sid=102	2026-12-11T20:56:09+09:00
 https://n.news.naver.com/mnews/article/421/0009323361?sid=102	2026-12-03T03:01:29+09:00
-https://n.news.naver.com/mnews/article/584/0000040096?sid=105	2026-11-11T11:34:03+09:00
 https://n.news.naver.com/mnews/article/586/0000142190?sid=102	2026-11-13T12:13:20+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=331497	2026-11-12T12:38:52+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=332131	2026-11-21T02:38:02+09:00
@@ -29,7 +28,6 @@ https://www.ccdailynews.com/news/articleView.html?idxno=2454495	2026-12-02T15:38
 https://www.ccreview.co.kr/news/articleView.html?idxno=362489	2026-11-12T12:38:53+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363309	2026-11-21T02:38:01+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363852	2026-11-28T03:44:37+09:00
-https://www.dongascience.com/news/view/80817	2026-11-11T11:34:03+09:00
 https://www.dynews.co.kr/news/articleView.html?idxno=873768	2026-11-13T02:25:51+09:00
 https://www.ekn.kr/web/view.php?key=20261112027258408	2026-11-12T12:38:52+09:00
 https://www.ekn.kr/web/view.php?key=20261125021494492	2026-11-26T04:00:46+09:00
@@ -55,6 +53,8 @@ https://www.newsworker.co.kr/news/articleView.html?idxno=514852	2026-11-19T02:52
 https://www.newsworker.co.kr/news/articleView.html?idxno=515267	2026-11-21T02:38:00+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=516121	2026-11-26T04:00:44+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=517582	2026-12-03T03:01:30+09:00
+https://www.newsworker.co.kr/news/articleView.html?idxno=519312	2026-12-11T20:56:10+09:00
+https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293515&CMPT_CD=P0010	2026-12-11T20:56:09+09:00
 https://www.sentv.co.kr/article/view/sentv202611270057	2026-11-27T13:49:27+09:00
 https://www.sisajournal.com/news/articleView.html?idxno=393835	2026-11-13T12:13:20+09:00
 https://www.tournews21.com/news/articleView.html?idxno=148206	2026-11-12T12:38:51+09:00
