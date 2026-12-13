@@ -22,7 +22,6 @@ https://www.ccdailynews.com/news/articleView.html?idxno=2453617	2026-11-27T03:52
 https://www.ccdailynews.com/news/articleView.html?idxno=2454495	2026-12-02T15:38:53+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363309	2026-11-21T02:38:01+09:00
 https://www.ccreview.co.kr/news/articleView.html?idxno=363852	2026-11-28T03:44:37+09:00
-https://www.dynews.co.kr/news/articleView.html?idxno=873768	2026-11-13T02:25:51+09:00
 https://www.ekn.kr/web/view.php?key=20261125021494492	2026-11-26T04:00:46+09:00
 https://www.goodkyung.com/news/articleView.html?idxno=293476	2026-11-16T11:35:53+09:00
 https://www.gukjenews.com/news/articleView.html?idxno=3756726	2026-11-19T12:59:31+09:00
@@ -36,6 +35,7 @@ https://www.joongdo.co.kr/web/view.php?key=20261202010000868	2026-12-03T03:01:28
 https://www.m-i.kr/news/articleView.html?idxno=2023541	2026-11-26T13:43:31+09:00
 https://www.m-i.kr/news/articleView.html?idxno=2024073	2026-11-27T03:52:33+09:00
 https://www.news1.kr/local/sejong-chungbuk/6373941	2026-12-03T03:01:29+09:00
+https://www.newstnt.com/news/articleView.html?idxno=733775	2026-12-13T09:58:23+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=514852	2026-11-19T02:52:03+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=515267	2026-11-21T02:38:00+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=516121	2026-11-26T04:00:44+09:00
@@ -44,5 +44,6 @@ https://www.newsworker.co.kr/news/articleView.html?idxno=519312	2026-12-11T20:56
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293515&CMPT_CD=P0010	2026-12-11T20:56:09+09:00
 https://www.sentv.co.kr/article/view/sentv202611270057	2026-11-27T13:49:27+09:00
 https://www.sisajournal.com/news/articleView.html?idxno=393835	2026-11-13T12:13:20+09:00
+https://www.thepublic.kr/news/articleView.html?idxno=331194	2026-12-13T09:58:24+09:00
 https://www.viva100.com/article/20261122500685	2026-11-23T12:33:40+09:00
 https://www.viva100.com/article/20261202500738	2026-12-02T15:38:54+09:00
