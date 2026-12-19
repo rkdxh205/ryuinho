@@ -1,5 +1,4 @@
 http://www.breaknews.com/1253938	2026-11-26T04:00:46+09:00
-http://www.ccnnews.co.kr/news/articleView.html?idxno=418012	2026-11-19T02:52:04+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418150	2026-11-21T02:38:02+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418426	2026-11-26T04:00:47+09:00
 http://www.ccnnews.co.kr/news/articleView.html?idxno=418609	2026-11-30T02:28:57+09:00
@@ -68,7 +67,6 @@ https://www.news1.kr/local/sejong-chungbuk/6387957	2026-12-16T13:10:45+09:00
 https://www.newspim.com/news/view/20261215001022	2026-12-16T01:25:25+09:00
 https://www.newspim.com/news/view/20261216001141	2026-12-16T19:05:45+09:00
 https://www.newstnt.com/news/articleView.html?idxno=733775	2026-12-13T09:58:23+09:00
-https://www.newsworker.co.kr/news/articleView.html?idxno=514852	2026-11-19T02:52:03+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=515267	2026-11-21T02:38:00+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=516121	2026-11-26T04:00:44+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=517582	2026-12-03T03:01:30+09:00
