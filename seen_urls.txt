@@ -10,7 +10,6 @@ http://www.dtnews24.com/news/articleView.html?idxno=817958	2026-12-03T03:01:28+0
 http://www.dtnews24.com/news/articleView.html?idxno=818522	2026-12-16T01:25:27+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=818620	2026-12-16T19:05:44+09:00
 https://cc.newdaily.co.kr/site/data/html/2026/12/15/2026121550401.html	2026-12-16T13:10:50+09:00
-https://daily.hankooki.com/news/articleView.html?idxno=1429554	2026-11-27T03:52:32+09:00
 https://daily.hankooki.com/news/articleView.html?idxno=1435790	2026-12-16T01:25:30+09:00
 https://n.news.naver.com/mnews/article/047/0002539205?sid=102	2026-12-11T20:56:09+09:00
 https://n.news.naver.com/mnews/article/056/0012314677?sid=102	2026-12-17T04:20:30+09:00
@@ -25,7 +24,6 @@ https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740727	2026-12-17T04:20:30+09:0
 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740928	2026-12-17T04:20:31+09:00
 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741111	2026-12-17T12:03:47+09:00
 https://www.aflnews.co.kr/news/articleView.html?idxno=332756	2026-12-01T07:07:22+09:00
-https://www.ccdailynews.com/news/articleView.html?idxno=2453617	2026-11-27T03:52:32+09:00
 https://www.ccdailynews.com/news/articleView.html?idxno=2454495	2026-12-02T15:38:53+09:00
 https://www.ccdailynews.com/news/articleView.html?idxno=2456817	2026-12-16T01:25:32+09:00
 https://www.ccdn.co.kr/news/articleView.html?idxno=1117489	2026-12-14T19:31:25+09:00
@@ -46,7 +44,6 @@ https://www.jbnews.com/news/articleView.html?idxno=1518379	2026-12-15T15:17:06+0
 https://www.joongdo.co.kr/web/view.php?key=20261202010000868	2026-12-03T03:01:28+09:00
 https://www.kmaeil.com/news/articleView.html?idxno=662912	2026-12-22T03:42:53+09:00
 https://www.kukinews.com/article/view/kuk202612150196?mtm_campaign=naver	2026-12-16T01:25:31+09:00
-https://www.m-i.kr/news/articleView.html?idxno=2024073	2026-11-27T03:52:33+09:00
 https://www.m-i.kr/news/articleView.html?idxno=2032421	2026-12-18T00:40:08+09:00
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602862463871	2026-12-22T03:42:54+09:00
 https://www.news1.kr/local/sejong-chungbuk/6373941	2026-12-03T03:01:29+09:00
