@@ -9,6 +9,7 @@ http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927028	2026-12-16T01:2
 http://www.dtnews24.com/news/articleView.html?idxno=817958	2026-12-03T03:01:28+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=818522	2026-12-16T01:25:27+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=818620	2026-12-16T19:05:44+09:00
+http://www.newsprime.co.kr/news/article.html?no=761129	2026-12-30T01:59:32+09:00
 https://cc.newdaily.co.kr/site/data/html/2026/12/15/2026121550401.html	2026-12-16T13:10:50+09:00
 https://daily.hankooki.com/news/articleView.html?idxno=1435790	2026-12-16T01:25:30+09:00
 https://n.news.naver.com/mnews/article/047/0002539205?sid=102	2026-12-11T20:56:09+09:00
@@ -56,6 +57,7 @@ https://www.newsworker.co.kr/news/articleView.html?idxno=519885	2026-12-16T01:25
 https://www.newsworker.co.kr/news/articleView.html?idxno=519887	2026-12-16T01:25:33+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=520204	2026-12-17T04:20:31+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=520643	2026-12-19T00:39:03+09:00
+https://www.newsworker.co.kr/news/articleView.html?idxno=522333	2026-12-30T01:59:33+09:00
 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293515&CMPT_CD=P0010	2026-12-11T20:56:09+09:00
 https://www.thepublic.kr/news/articleView.html?idxno=331194	2026-12-13T09:58:24+09:00
 https://www.tournews21.com/news/articleView.html?idxno=150513	2026-12-16T13:10:48+09:00
