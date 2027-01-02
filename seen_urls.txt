@@ -5,7 +5,6 @@ http://www.ccnnews.co.kr/news/articleView.html?idxno=420303	2026-12-31T12:27:59+
 http://www.cctimes.kr/news/articleView.html?idxno=942595	2026-12-16T13:10:50+09:00
 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927028	2026-12-16T01:25:26+09:00
 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929670	2026-12-30T12:16:36+09:00
-http://www.dtnews24.com/news/articleView.html?idxno=817958	2026-12-03T03:01:28+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=818522	2026-12-16T01:25:27+09:00
 http://www.dtnews24.com/news/articleView.html?idxno=818620	2026-12-16T19:05:44+09:00
 http://www.newsprime.co.kr/news/article.html?no=761129	2026-12-30T01:59:32+09:00
@@ -15,7 +14,6 @@ https://n.news.naver.com/mnews/article/047/0002539205?sid=102	2026-12-11T20:56:0
 https://n.news.naver.com/mnews/article/056/0012314677?sid=102	2026-12-17T04:20:30+09:00
 https://n.news.naver.com/mnews/article/056/0012314846?sid=102	2026-12-17T04:20:31+09:00
 https://n.news.naver.com/mnews/article/056/0012315087?sid=101	2026-12-17T12:03:47+09:00
-https://n.news.naver.com/mnews/article/421/0009323361?sid=102	2026-12-03T03:01:29+09:00
 https://n.news.naver.com/mnews/article/421/0009346852?sid=102	2026-12-16T13:10:45+09:00
 https://n.news.naver.com/mnews/article/656/0000195622?sid=102	2026-12-16T13:10:46+09:00
 https://n.news.naver.com/mnews/article/656/0000195641?sid=102	2026-12-16T13:10:47+09:00
@@ -37,19 +35,16 @@ https://www.gukjenews.com/news/articleView.html?idxno=3784781	2026-12-17T12:03:4
 https://www.gukjenews.com/news/articleView.html?idxno=3796249	2026-12-30T12:16:35+09:00
 https://www.inews365.com/news/article.html?no=948171	2026-12-16T01:25:28+09:00
 https://www.jbnews.com/news/articleView.html?idxno=1518379	2026-12-15T15:17:06+09:00
-https://www.joongdo.co.kr/web/view.php?key=20261202010000868	2026-12-03T03:01:28+09:00
 https://www.kmaeil.com/news/articleView.html?idxno=662912	2026-12-22T03:42:53+09:00
 https://www.kukinews.com/article/view/kuk202612150196?mtm_campaign=naver	2026-12-16T01:25:31+09:00
 https://www.m-i.kr/news/articleView.html?idxno=2032421	2026-12-18T00:40:08+09:00
 https://www.m-i.kr/news/articleView.html?idxno=2036532	2026-12-30T12:16:34+09:00
 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602862463871	2026-12-22T03:42:54+09:00
-https://www.news1.kr/local/sejong-chungbuk/6373941	2026-12-03T03:01:29+09:00
 https://www.news1.kr/local/sejong-chungbuk/6387957	2026-12-16T13:10:45+09:00
 https://www.newsclaim.co.kr/news/articleView.html?idxno=3087843	2026-12-22T03:42:54+09:00
 https://www.newspim.com/news/view/20261215001022	2026-12-16T01:25:25+09:00
 https://www.newspim.com/news/view/20261216001141	2026-12-16T19:05:45+09:00
 https://www.newstnt.com/news/articleView.html?idxno=733775	2026-12-13T09:58:23+09:00
-https://www.newsworker.co.kr/news/articleView.html?idxno=517582	2026-12-03T03:01:30+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=519312	2026-12-11T20:56:10+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=519885	2026-12-16T01:25:28+09:00
 https://www.newsworker.co.kr/news/articleView.html?idxno=519887	2026-12-16T01:25:33+09:00
